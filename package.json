@@ -1,0 +1,31 @@
+{
+  "name": "powerpoint-slide-generator",
+  "version": "1.0.0",
+  "description": "Automatic PowerPoint slide generator with AI-powered images and technical diagrams",
+  "main": "interactive_slide_generator.js",
+  "scripts": {
+    "start": "node interactive_slide_generator.js",
+    "basic": "node generate_slides_from_json.js",
+    "diagrams": "node demo_with_diagrams.js",
+    "interactive": "node interactive_slide_generator.js",
+    "dalle": "node dalle_only_generator.js",
+    "dalle-save": "node dalle_with_image_save.js"
+  },
+  "keywords": [
+    "powerpoint",
+    "slides",
+    "automation",
+    "dall-e",
+    "education",
+    "electrical-engineering"
+  ],
+  "dependencies": {
+    "canvas": "^3.2.0",
+    "dotenv": "^17.2.2",
+    "node-fetch": "^3.3.2",
+    "pptxgenjs": "^4.0.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
